@@ -1,0 +1,18 @@
+pandas>=1.5,<3.0
+numpy>=1.24,<2.0
+scikit-learn>=1.2,<2.0
+scipy>=1.10,<2.0
+matplotlib>=3.6,<4.0
+seaborn>=0.12,<0.14
+nltk>=3.8,<4.0
+wordcloud>=1.9,<2.0
+pyarrow>=12.0,<17.0
+jupyter>=1.0,<2.0
+joblib>=1.2,<2.0
+pytest>=7.0,<8.0
+pytest-cov>=4.0,<5.0
+
+# Optional: Transformer models (requires GPU for efficient training)
+transformers>=4.30.0
+torch>=2.0.0
+
