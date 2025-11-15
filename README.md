@@ -273,6 +273,6 @@ If you use this project in your research, please cite:
   author = {Farhad Hassani},
   title = {CFPB Customer Complaint Text Analysis},
   year = {2025},
-  url = {https://github.com/yourusername/cfpb-nlp}
+  url = {https://github.com/farhadhassani/customer-complaint-text-analysis/}
 }
 ```
