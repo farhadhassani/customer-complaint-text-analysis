@@ -34,11 +34,6 @@ Designed for CPU-only execution on Windows 10 using Python 3.10+ with optional G
    - CPU inference ready
    - Optional domain-adaptive pretraining
 
-3. **Multi-Task Learning**
-   - Joint prediction of product + issue
-- Shared representation learning
-- Hierarchical consistency evaluation
-
 ### Analysis & Evaluation
 
 - Comprehensive evaluation metrics (accuracy, macro/micro/weighted F1, balanced accuracy)
@@ -262,9 +257,6 @@ See `notebooks/04_distilbert_colab_training.ipynb` for a complete, self-containe
 
 The notebook can be uploaded directly to Google Colab and run end-to-end.
 
-## License
-
-MIT License - see LICENSE file for details.
 
 ## Documentation
 
